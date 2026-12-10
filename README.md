@@ -28,15 +28,6 @@ I enjoy exploring new tools and learning how technology can turn ideas into real
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yusukung1-blip&show_icons=true&theme=github_dark&hide_border=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yusukung1-blip&layout=compact&theme=github_dark&hide_border=true" height="160"/>
-</p>
-
----
-
 ### 🌱 My Goal
 
 > Keep learning, keep creating, and turn ideas into reality.
